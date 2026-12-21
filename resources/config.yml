@@ -1,0 +1,8 @@
+# Configure which OAuth2 scopes are exposed by XAuthPlayedTime.
+scopes:
+  playtime:
+    enabled: true
+    name: "playtime"
+  seconds:
+    enabled: true
+    name: "playtime:seconds"

@@ -1,0 +1,10 @@
+name: XAuthPlayedTime
+version: 1.0.0
+api: 5.0.0
+main: ChernegaSergiy\XAuthScope\PlayedTime\Main
+author: ChernegaSergiy
+website: https://github.com/xauth-ecosystem/xauth-scope-playedtime
+description: XAuth Plugin Scope Provider bridge for PlayedTime
+depend:
+  - XAuth
+  - PlayedTime
