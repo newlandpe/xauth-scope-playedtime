@@ -25,10 +25,10 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\XAuthScope\PlayedTime;
+namespace Newlandpe\XAuthScope\PlayedTime;
 
-use ChernegaSergiy\XAuth\Presentation\Scope\ScopePlugin;
-use ChernegaSergiy\XAuth\Domain\Event\FetchScopesEvent;
+use Newlandpe\XAuth\Presentation\Scope\ScopePlugin;
+use Newlandpe\XAuth\Domain\Event\FetchScopesEvent;
 use DateInterval;
 use DateTimeImmutable;
 use supercrafter333\PlayedTime\PlayedTimeLoader;
