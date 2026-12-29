@@ -1,3 +1,5 @@
+<img src=".github/logo.png" align="right" width="128" alt="XAuth logo">
+
 # XAuthPlayedTime
 
 [![Build](https://github.com/newlandpe/xauth-scope-playedtime/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/xauth-scope-playedtime/actions/workflows/build.yml)
